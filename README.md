@@ -18,8 +18,8 @@
 ## 실행 방법
 
 ```bash
-git clone https://github.com/HoGenny/gachon-graderoad.git
-cd gachon-graderoad
+git clone https://github.com/HoGenny/gradroad.git
+cd gradroad
 python app.py
 ```
 
@@ -76,7 +76,7 @@ GradRoad Web App self-test
 ## 폴더 구성
 
 ```text
-gachon-graderoad/
+gradroad/
 ├─ app.py
 ├─ README.md
 ├─ requirements.txt
